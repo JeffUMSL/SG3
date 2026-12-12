@@ -1,0 +1,4 @@
+Ballot: BALLOT00000004.PNG
+Incorrect number of patterns.
+Patterns found: 5
+Pattern locations: [(100, 100), (900, 100), (100, 900), (900, 900), (1300, 1300)]
